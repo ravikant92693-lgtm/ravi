@@ -1,0 +1,64 @@
+<form method="post">
+<table border=1>
+<tr>
+<th>Customer_id</th>
+<th><input type=text name=t1></th>
+</tr>
+<tr>
+<th>Customer_name</th>
+<th><input type=text name=t2></th>
+</tr>
+<tr>
+<th>Address</th>
+<th><input type=text name=t3></th>
+</tr>
+<tr>
+<th>Mob_no</th>
+<th><input type=text name=t4></th>
+</tr>
+<tr>
+<th>Dob</th>
+<th><input type=date name=t5></th>
+</tr>
+
+<tr>
+<th>Gender</th>
+<th> <select name=t6>
+	<option value="select any of the above">select any of the above</option>
+	<option value="male">male</option>
+	<option value="Female">Female</option>
+	<option value="Others">Others</option>
+	</select>
+</th>
+</tr>
+
+
+
+<tr>
+<th>Marital_status</th>
+<th><input type=text name=t7></th>
+</tr>
+<tr>
+<th>Created_date</th>
+<th><input type=date name=t8></th>
+</tr>
+<tr>
+<th>Created_by</th>
+<th><input type=text name=t9></th>
+</tr>
+
+<tr>
+<th colspan=2><input type=button value=new>
+              <input type=submit formaction="http://127.0.0.1:5004/save" value=Save>
+	      <input type=submit formaction="http://127.0.0.1:5004/update" value=Update>
+	      <input type=submit formaction="http://127.0.0.1:5004/delete" value=Delete></th>
+</tr>
+<tr>
+<th colspan=2>
+<input type=submit formaction="http://127.0.0.1:5004/allsearch" value=AllSearch>
+<input type=submit formaction="http://127.0.0.1:5004/psearch" value=Psearch>
+<input type=button value=Home>
+</th>
+</tr>
+</form>
+</table>
